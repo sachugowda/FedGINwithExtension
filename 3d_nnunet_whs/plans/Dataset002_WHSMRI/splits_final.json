@@ -1,0 +1,132 @@
+[
+    {
+        "train": [
+            "CD_Case3001",
+            "CD_Case3002",
+            "CD_Case3003",
+            "CD_Case3005",
+            "CD_Case3006",
+            "CD_Case3007",
+            "CD_Case3008",
+            "CD_Case3010",
+            "CD_Case3011",
+            "CD_Case3012",
+            "CD_Case3013",
+            "CD_Case3015",
+            "CD_Case3016",
+            "CD_Case3018",
+            "CD_Case3019",
+            "CD_Case3020"
+        ],
+        "val": [
+            "CD_Case3004",
+            "CD_Case3009",
+            "CD_Case3014",
+            "CD_Case3017"
+        ]
+    },
+    {
+        "train": [
+            "CD_Case3002",
+            "CD_Case3003",
+            "CD_Case3004",
+            "CD_Case3005",
+            "CD_Case3006",
+            "CD_Case3007",
+            "CD_Case3008",
+            "CD_Case3009",
+            "CD_Case3010",
+            "CD_Case3012",
+            "CD_Case3014",
+            "CD_Case3015",
+            "CD_Case3017",
+            "CD_Case3018",
+            "CD_Case3019",
+            "CD_Case3020"
+        ],
+        "val": [
+            "CD_Case3001",
+            "CD_Case3011",
+            "CD_Case3013",
+            "CD_Case3016"
+        ]
+    },
+    {
+        "train": [
+            "CD_Case3001",
+            "CD_Case3002",
+            "CD_Case3003",
+            "CD_Case3004",
+            "CD_Case3005",
+            "CD_Case3006",
+            "CD_Case3009",
+            "CD_Case3010",
+            "CD_Case3011",
+            "CD_Case3013",
+            "CD_Case3014",
+            "CD_Case3015",
+            "CD_Case3016",
+            "CD_Case3017",
+            "CD_Case3019",
+            "CD_Case3020"
+        ],
+        "val": [
+            "CD_Case3007",
+            "CD_Case3008",
+            "CD_Case3012",
+            "CD_Case3018"
+        ]
+    },
+    {
+        "train": [
+            "CD_Case3001",
+            "CD_Case3002",
+            "CD_Case3003",
+            "CD_Case3004",
+            "CD_Case3005",
+            "CD_Case3006",
+            "CD_Case3007",
+            "CD_Case3008",
+            "CD_Case3009",
+            "CD_Case3011",
+            "CD_Case3012",
+            "CD_Case3013",
+            "CD_Case3014",
+            "CD_Case3016",
+            "CD_Case3017",
+            "CD_Case3018"
+        ],
+        "val": [
+            "CD_Case3010",
+            "CD_Case3015",
+            "CD_Case3019",
+            "CD_Case3020"
+        ]
+    },
+    {
+        "train": [
+            "CD_Case3001",
+            "CD_Case3004",
+            "CD_Case3007",
+            "CD_Case3008",
+            "CD_Case3009",
+            "CD_Case3010",
+            "CD_Case3011",
+            "CD_Case3012",
+            "CD_Case3013",
+            "CD_Case3014",
+            "CD_Case3015",
+            "CD_Case3016",
+            "CD_Case3017",
+            "CD_Case3018",
+            "CD_Case3019",
+            "CD_Case3020"
+        ],
+        "val": [
+            "CD_Case3002",
+            "CD_Case3003",
+            "CD_Case3005",
+            "CD_Case3006"
+        ]
+    }
+]

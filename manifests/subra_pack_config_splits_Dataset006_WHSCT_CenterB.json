@@ -1,0 +1,132 @@
+[
+    {
+        "train": [
+            "B_Case2001",
+            "B_Case2002",
+            "B_Case2003",
+            "B_Case2005",
+            "B_Case2006",
+            "B_Case2007",
+            "B_Case2008",
+            "B_Case2010",
+            "B_Case2011",
+            "B_Case2012",
+            "B_Case2013",
+            "B_Case2015",
+            "B_Case2016",
+            "B_Case2018",
+            "B_Case2019",
+            "B_Case2020"
+        ],
+        "val": [
+            "B_Case2004",
+            "B_Case2009",
+            "B_Case2014",
+            "B_Case2017"
+        ]
+    },
+    {
+        "train": [
+            "B_Case2002",
+            "B_Case2003",
+            "B_Case2004",
+            "B_Case2005",
+            "B_Case2006",
+            "B_Case2007",
+            "B_Case2008",
+            "B_Case2009",
+            "B_Case2010",
+            "B_Case2012",
+            "B_Case2014",
+            "B_Case2015",
+            "B_Case2017",
+            "B_Case2018",
+            "B_Case2019",
+            "B_Case2020"
+        ],
+        "val": [
+            "B_Case2001",
+            "B_Case2011",
+            "B_Case2013",
+            "B_Case2016"
+        ]
+    },
+    {
+        "train": [
+            "B_Case2001",
+            "B_Case2002",
+            "B_Case2003",
+            "B_Case2004",
+            "B_Case2005",
+            "B_Case2006",
+            "B_Case2009",
+            "B_Case2010",
+            "B_Case2011",
+            "B_Case2013",
+            "B_Case2014",
+            "B_Case2015",
+            "B_Case2016",
+            "B_Case2017",
+            "B_Case2019",
+            "B_Case2020"
+        ],
+        "val": [
+            "B_Case2007",
+            "B_Case2008",
+            "B_Case2012",
+            "B_Case2018"
+        ]
+    },
+    {
+        "train": [
+            "B_Case2001",
+            "B_Case2002",
+            "B_Case2003",
+            "B_Case2004",
+            "B_Case2005",
+            "B_Case2006",
+            "B_Case2007",
+            "B_Case2008",
+            "B_Case2009",
+            "B_Case2011",
+            "B_Case2012",
+            "B_Case2013",
+            "B_Case2014",
+            "B_Case2016",
+            "B_Case2017",
+            "B_Case2018"
+        ],
+        "val": [
+            "B_Case2010",
+            "B_Case2015",
+            "B_Case2019",
+            "B_Case2020"
+        ]
+    },
+    {
+        "train": [
+            "B_Case2001",
+            "B_Case2004",
+            "B_Case2007",
+            "B_Case2008",
+            "B_Case2009",
+            "B_Case2010",
+            "B_Case2011",
+            "B_Case2012",
+            "B_Case2013",
+            "B_Case2014",
+            "B_Case2015",
+            "B_Case2016",
+            "B_Case2017",
+            "B_Case2018",
+            "B_Case2019",
+            "B_Case2020"
+        ],
+        "val": [
+            "B_Case2002",
+            "B_Case2003",
+            "B_Case2005",
+            "B_Case2006"
+        ]
+    }
+]

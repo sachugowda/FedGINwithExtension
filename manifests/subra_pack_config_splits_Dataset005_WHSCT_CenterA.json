@@ -1,0 +1,132 @@
+[
+    {
+        "train": [
+            "A_Case1001",
+            "A_Case1002",
+            "A_Case1003",
+            "A_Case1005",
+            "A_Case1006",
+            "A_Case1007",
+            "A_Case1008",
+            "A_Case1010",
+            "A_Case1011",
+            "A_Case1012",
+            "A_Case1013",
+            "A_Case1015",
+            "A_Case1016",
+            "A_Case1018",
+            "A_Case1019",
+            "A_Case1020"
+        ],
+        "val": [
+            "A_Case1004",
+            "A_Case1009",
+            "A_Case1014",
+            "A_Case1017"
+        ]
+    },
+    {
+        "train": [
+            "A_Case1002",
+            "A_Case1003",
+            "A_Case1004",
+            "A_Case1005",
+            "A_Case1006",
+            "A_Case1007",
+            "A_Case1008",
+            "A_Case1009",
+            "A_Case1010",
+            "A_Case1012",
+            "A_Case1014",
+            "A_Case1015",
+            "A_Case1017",
+            "A_Case1018",
+            "A_Case1019",
+            "A_Case1020"
+        ],
+        "val": [
+            "A_Case1001",
+            "A_Case1011",
+            "A_Case1013",
+            "A_Case1016"
+        ]
+    },
+    {
+        "train": [
+            "A_Case1001",
+            "A_Case1002",
+            "A_Case1003",
+            "A_Case1004",
+            "A_Case1005",
+            "A_Case1006",
+            "A_Case1009",
+            "A_Case1010",
+            "A_Case1011",
+            "A_Case1013",
+            "A_Case1014",
+            "A_Case1015",
+            "A_Case1016",
+            "A_Case1017",
+            "A_Case1019",
+            "A_Case1020"
+        ],
+        "val": [
+            "A_Case1007",
+            "A_Case1008",
+            "A_Case1012",
+            "A_Case1018"
+        ]
+    },
+    {
+        "train": [
+            "A_Case1001",
+            "A_Case1002",
+            "A_Case1003",
+            "A_Case1004",
+            "A_Case1005",
+            "A_Case1006",
+            "A_Case1007",
+            "A_Case1008",
+            "A_Case1009",
+            "A_Case1011",
+            "A_Case1012",
+            "A_Case1013",
+            "A_Case1014",
+            "A_Case1016",
+            "A_Case1017",
+            "A_Case1018"
+        ],
+        "val": [
+            "A_Case1010",
+            "A_Case1015",
+            "A_Case1019",
+            "A_Case1020"
+        ]
+    },
+    {
+        "train": [
+            "A_Case1001",
+            "A_Case1004",
+            "A_Case1007",
+            "A_Case1008",
+            "A_Case1009",
+            "A_Case1010",
+            "A_Case1011",
+            "A_Case1012",
+            "A_Case1013",
+            "A_Case1014",
+            "A_Case1015",
+            "A_Case1016",
+            "A_Case1017",
+            "A_Case1018",
+            "A_Case1019",
+            "A_Case1020"
+        ],
+        "val": [
+            "A_Case1002",
+            "A_Case1003",
+            "A_Case1005",
+            "A_Case1006"
+        ]
+    }
+]

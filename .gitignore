@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+wandb/
+*.pth
+*.pt
+*.nii
+*.nii.gz
+*.npy
+*.zip
+*.tar.gz
+nnUNet_raw/
+nnUNet_preprocessed/
+nnUNet_results/
+checkpoints*/
+.env
