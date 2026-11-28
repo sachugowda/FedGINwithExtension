@@ -1,0 +1,16 @@
+FedGIN with extension
+Copyright 2026 the authors of "Federated Learning for Cross-Modality Medical Image Segmentation
+via Augmentation-Driven Generalization".
+
+This product includes code written for the paper above, licensed under the Apache License 2.0 (see LICENSE).
+
+Third-party components and ideas (please consult the original licences before reuse):
+* nnU-Net (Isensee et al.), Apache-2.0, https://github.com/MIC-DKFZ/nnUNet. The trainer classes
+  in 3d_nnunet_whs/gin/ extend nnU-Net's nnUNetTrainer. The nnU-Net package itself is not included.
+* GIN (Ouyang et al., "Causality-inspired single-source domain generalization for medical image
+  segmentation", arXiv:2111.12525) and its reference code at
+  https://github.com/cheng-01037/Causality-Medical-Image-Domain-Generalization. The GIN augmentation in this
+  repository follows that method. The licence of the reference code was not verified when this release was prepared.
+* Progressive Random Convolutions (arXiv:2304.00424), FreeSDG, RaffeSDG, FMix and FMAug are comparator
+  methods re-implemented or adapted in the 2d_* folders; see the cited papers and original repositories for their terms.
+* Datasets (CARE whole-heart segmentation, AMOS, TotalSegmentator) are not included and keep their own licences.

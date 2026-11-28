@@ -79,4 +79,4 @@ See `2d_whole_heart/README.md`. Centralized and MRI-only models were trained for
 
 ## License
 
-To be added by the authors.
+The code of this repository is released under the Apache License 2.0 (see `LICENSE`). Third-party components and datasets keep their own licences; see `NOTICE`.
